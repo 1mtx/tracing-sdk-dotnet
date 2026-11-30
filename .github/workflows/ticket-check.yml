@@ -1,4 +1,4 @@
-# Check quản lý thay đổi ISO 27001 (1mtx/vmatrix-process-report: docs/04-iso-27001-thay-doi.md, FR-29 của 3D-Process; gắn vào kho này theo O-13).
+# Check quản lý thay đổi ISO 27001 (1mtx/vmatrix-process-report: docs/04-iso-27001-thay-doi.md, FR-29 của 3D-Process; gắn vào kho này theo O-14).
 # PR: tên nhánh và tiêu đề PR phải có mã ticket. Push vào nhánh chính: commit không qua PR mà chạm ngoài hồ sơ thì báo đỏ.
 # Kho này công khai nên bật được bảo vệ nhánh; khi chưa bật, check này chỉ phát hiện, không chặn được merge.
 name: ticket-check
